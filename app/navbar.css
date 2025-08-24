@@ -1,0 +1,156 @@
+/* Hamburger styles */
+.navbar-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  gap: 6px;
+  position: relative; /* create stacking context for z-index */
+  z-index: 1005; /* higher than contact so it stays visible */
+}
+.navbar-hamburger span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background: #171717;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+.navbar-hamburger.open span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+.navbar-hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.navbar-hamburger.open span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 20px;
+  }
+  .navbar-hamburger {
+    display: flex;
+    /* keep the hamburger fixed so it always stays on top */
+    position: fixed;
+    top: 18px;
+    right: 20px;
+    z-index: 2000;
+  }
+  .navbar-links {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100vw;
+    background: #C0AF85;
+    flex-direction: column;
+    align-items: flex-start;
+  padding: 12px 0 6px 0;
+  gap: 4px;
+  display: none !important;
+    z-index: 1001;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+  }
+  .navbar-links.show {
+    display: flex !important;
+  }
+  .navbar-links li {
+    width: 100%;
+  padding: 2px 12px;
+  margin: 0;
+  }
+  .navbar-links a {
+    display: block;
+    width: 100%;
+    padding: 8px 0;
+    font-size: 1.05rem;
+  }
+  .mobile-contact { display: block; }
+  .navbar-contact {
+    /* always hide the floating contact on mobile; use mobile-contact inside menu instead */
+    display: none !important;
+    position: absolute;
+    top: auto;
+    bottom: 12px;
+    right: 32px;
+    z-index: 1001; /* keep below hamburger */
+  }
+  /* even when `.show` is added, keep it hidden on mobile */
+  .navbar-contact.show {
+    display: none !important;
+  }
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: #C0AF85;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 56px;
+  height: 76px;
+  box-sizing: border-box;
+  z-index: 3000; /* Ensure navbar stays above all other elements */
+  /* subtle separation */
+  box-shadow: 0 1px 0 rgba(0,0,0,0.06);
+}
+
+
+.navbar-logo {
+  font-size: 2.3rem;
+  color: #171717 !important; /* Force dark color regardless of color scheme */
+  font-weight: 700;
+}
+
+.font-inria-serif {
+  font-family: var(--font-inria-serif) !important;
+}
+.font-inria-sans {
+  font-family: var(--font-inria-sans) !important;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links a {
+  font-family: var(--font-inria-sans);
+  color: #171717;
+  font-size: 1.2rem;
+  font-weight: 400;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+  color: #000;
+}
+
+.navbar-contact {
+  background: #171717;
+  color: #fff;
+  border-radius: 12px;
+  padding: 8px 18px;
+  font-family: var(--font-inria-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.navbar-contact:hover {
+  background: #000;
+}

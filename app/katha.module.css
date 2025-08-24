@@ -1,0 +1,178 @@
+.page {
+  min-height: 100vh;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-inria-sans);
+  background-color: #f5f0e8;
+  color: #171717;
+  overflow-x: hidden;
+}
+
+.header {
+  text-align: center;
+  padding: 100px 20px 60px;
+  background-color: #c0af85;
+  color: #171717;
+  position: relative;
+}
+
+.title {
+  font-family: var(--font-inria-serif);
+  font-size: 4rem;
+  color: #171717;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-family: var(--font-inria-sans);
+  font-size: 1.5rem;
+  color: #464545;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.introSection {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #9E875D;
+  color: white;
+}
+
+.quote {
+  font-family: var(--font-inria-serif);
+  font-size: 2rem;
+  font-style: italic;
+  margin-bottom: 30px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.introText {
+  font-family: var(--font-inria-sans);
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.benefitsSection {
+  padding: 60px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  background-color: #f5f0e8;
+}
+
+.benefitCard {
+  flex: 1 1 250px;
+  max-width: 300px;
+  text-align: center;
+  padding: 30px;
+  border-radius: 8px;
+  background-color: #c0af85;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.benefitTitle {
+  font-family: var(--font-inria-serif);
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.benefitDescription {
+  font-family: var(--font-inria-sans);
+  font-size: 1rem;
+  color: #171717;
+}
+
+.typesSection {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #c0af85;
+}
+
+.typesTitle {
+  font-family: var(--font-inria-serif);
+  font-size: 2.5rem;
+  color: #171717;
+  margin-bottom: 50px;
+}
+
+.scheduleSection {
+  padding: 80px 20px;
+  background-color: #f5f0e8;
+}
+
+.scheduleTitle {
+  font-family: var(--font-inria-serif);
+  font-size: 2.5rem;
+  color: #171717;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.scheduleInfo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.scheduleColumn {
+  flex: 1 1 300px;
+  max-width: 400px;
+}
+
+.scheduleHeading {
+  font-family: var(--font-inria-serif);
+  font-size: 1.5rem;
+  color: #9E875D;
+  margin-bottom: 20px;
+}
+
+.scheduleText {
+  font-family: var(--font-inria-sans);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #171717;
+}
+
+.joinButton {
+  display: block;
+  width: 300px;
+  margin: 40px auto 0;
+  padding: 15px 25px;
+  background-color: #9E875D;
+  color: white;
+  text-align: center;
+  font-family: var(--font-inria-sans);
+  font-size: 1.1rem;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.joinButton:hover {
+  background-color: #87734d;
+  transform: translateY(-2px);
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+  
+  .quote {
+    font-size: 1.7rem;
+  }
+  
+  .benefitCard {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
